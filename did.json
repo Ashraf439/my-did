@@ -1,0 +1,25 @@
+{
+  "@context": [
+    "https://w3.org",
+    "https://w3id.org"
+  ],
+  "id": "did:web:Ashraf439.github.io:my-did",
+  "verificationMethod": [
+    {
+      "id": "did:web:Ashraf439.github.io:my-did#key-1",
+      "type": "JsonWebKey2020",
+      "controller": "did",
+      "publicKeyJwk": {
+        "kty": "OKP",
+        "crv": "Ed25519",
+        "x": "12nf7lvycCZ5PPv2lUQFt0TCTBNii1u12mDzF93Oaxs"
+      }
+    }
+  ],
+  "authentication": [
+    "did:web:Ashraf439.github.io:my-did#key-1"
+  ],
+  "assertionMethod": [
+    "did:web:Ashraf439.github.io:my-did#key-1"
+  ]
+}
