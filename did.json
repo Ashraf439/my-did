@@ -1,18 +1,18 @@
 {
   "@context": [
-    "https://w3.org",
-    "https://w3id.org"
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
   ],
   "id": "did:web:Ashraf439.github.io:my-did",
   "verificationMethod": [
     {
       "id": "did:web:Ashraf439.github.io:my-did#key-1",
       "type": "JsonWebKey2020",
-      "controller": "did",
+      "controller": "did:web:Ashraf439.github.io:my-did",
       "publicKeyJwk": {
         "kty": "OKP",
         "crv": "Ed25519",
-        "x": "12nf7lvycCZ5PPv2lUQFt0TCTBNii1u12mDzF93Oaxs"
+        "x": "SO3XfSCH9aIgGwXWLtR_ufiZTxR2kucwmu6pHAxBxbE"
       }
     }
   ],
